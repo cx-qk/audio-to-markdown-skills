@@ -1,0 +1,4 @@
+interface:
+  display_name: "稿件整理成可读文档"
+  short_description: "保留全部主题信息并整理成通顺、分章节的 Markdown 文档"
+  default_prompt: "使用 $organize-transcript-document 将这份稿子整理成忠于原内容、通顺并按主题分章的 Markdown 文档。"

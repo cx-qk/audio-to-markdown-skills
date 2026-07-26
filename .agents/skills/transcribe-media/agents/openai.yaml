@@ -1,0 +1,4 @@
+interface:
+  display_name: "音视频最小校订转写"
+  short_description: "使用本地 Whisper 转写音视频，并以最小修改修复为可阅读文本"
+  default_prompt: "使用 $transcribe-media 转写这个音频或视频，并只做最小必要修改，把全文修到可阅读，不要润色、改写表达或添加校订标记。"

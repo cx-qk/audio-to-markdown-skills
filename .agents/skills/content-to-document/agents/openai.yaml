@@ -1,0 +1,4 @@
+interface:
+  display_name: "内容清洗与文档整理入口"
+  short_description: "把音频等输入依次清洗为可读稿并整理成正式 Markdown 文档"
+  default_prompt: "使用 $content-to-document 将这个输入先清洗成第一遍稿子，再整理成最终 Markdown 文档。"
